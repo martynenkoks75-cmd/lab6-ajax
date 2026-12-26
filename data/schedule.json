@@ -1,0 +1,145 @@
+[
+  {
+    "day": 1,
+    "slot": 1,
+    "subject": "Веб-программирование",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 1",
+    "room": "201",
+    "format": "Лекция",
+    "week": "both"
+  },
+  {
+    "day": 1,
+    "slot": 2,
+    "subject": "Базы данных",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 2",
+    "room": "202",
+    "format": "Практика",
+    "week": "both"
+  },
+  {
+    "day": 2,
+    "slot": 1,
+    "subject": "Дискретная математика",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 3",
+    "room": "203",
+    "format": "Лекция",
+    "week": "upper"
+  },
+  {
+    "day": 2,
+    "slot": 2,
+    "subject": "Иностранный язык",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 1",
+    "room": "204",
+    "format": "Практика",
+    "week": "lower"
+  },
+  {
+    "day": 3,
+    "slot": 1,
+    "subject": "Компьютерные сети",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 2",
+    "room": "205",
+    "format": "Лекция",
+    "week": "both"
+  },
+  {
+    "day": 3,
+    "slot": 2,
+    "subject": "Алгоритмы",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 3",
+    "room": "206",
+    "format": "Практика",
+    "week": "both"
+  },
+  {
+    "day": 4,
+    "slot": 1,
+    "subject": "Информационные системы",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 1",
+    "room": "207",
+    "format": "Лекция",
+    "week": "both"
+  },
+  {
+    "day": 4,
+    "slot": 2,
+    "subject": "Физическая культура",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 2",
+    "room": "208",
+    "format": "Практика",
+    "week": "both"
+  },
+  {
+    "day": 5,
+    "slot": 1,
+    "subject": "Проектный практикум",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 3",
+    "room": "209",
+    "format": "Лекция",
+    "week": "both"
+  },
+  {
+    "day": 5,
+    "slot": 2,
+    "subject": "Математический анализ",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 1",
+    "room": "210",
+    "format": "Практика",
+    "week": "both"
+  },
+  {
+    "day": 6,
+    "slot": 1,
+    "subject": "Программирование",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 2",
+    "room": "211",
+    "format": "Лекция",
+    "week": "both"
+  },
+  {
+    "day": 6,
+    "slot": 2,
+    "subject": "Инженерная графика",
+    "course": 1,
+    "group": "ИВТ-3",
+    "teacher": "Преподаватель 3",
+    "room": "212",
+    "format": "Практика",
+    "week": "both"
+  },
+  {
+    "day": 1,
+    "slot": 3,
+    "subject": "Объектно-ориентированное программирование",
+    "course": 2,
+    "group": "ИВТ-4",
+    "teacher": "Преподаватель 4",
+    "room": "210",
+    "format": "Практика",
+    "week": "both"
+  }
+]

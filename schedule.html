@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание занятий — Лабораторная № 6</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-view="schedule">
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="bar"><div class="wrap bar__inner"><a class="brand" href="index.html">Веб-практикум</a><nav aria-label="Разделы"><a href="index.html">Поиск</a><a href="news.html">Новости</a><a href="schedule.html" aria-current="page">Расписание</a></nav></div></header>
+  <main class="wrap main" id="content"><p class="eyebrow">Лабораторная № 6 · AJAX</p><h1>Расписание занятий</h1><p>Демонстрационные данные. Предметы и преподаватели приведены для примера.</p><div class="schedule-date"><time id="today"></time><span id="week" tabindex="0"><span id="week-name"></span><span class="week-tip" id="week-tip"></span></span></div>
+<form class="filters" id="schedule-form"><label>Предмет<input name="subject" type="search" maxlength="100" placeholder="Например, базы данных"></label><label>Курс<select name="course"><option value="">Все курсы</option></select></label><label>Группа<select name="group"><option value="">Все группы</option></select></label><label>День недели<select name="day"></select></label><button type="reset">Сбросить</button></form><p id="status" role="status"></p><div id="lessons" class="lessons"></div></main>
+  <footer class="wrap footer">Бондаренко Ксения Константиновна · Веб-программирование</footer>
+</body>
+</html>

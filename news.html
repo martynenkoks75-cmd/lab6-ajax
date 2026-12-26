@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новости практикума — Лабораторная № 6</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-view="news">
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="bar"><div class="wrap bar__inner"><a class="brand" href="index.html">Веб-практикум</a><nav aria-label="Разделы"><a href="index.html">Поиск</a><a href="news.html" aria-current="page">Новости</a><a href="schedule.html">Расписание</a></nav></div></header>
+  <main class="wrap main" id="content"><p class="eyebrow">Лабораторная № 6 · AJAX</p><h1>Новости практикума</h1><p>Учебная лента. На странице показывается до пяти новостей.</p><form class="filters" id="filters"><label>Запрос<input name="q" type="search" maxlength="100" placeholder="Например, семинар JSON"></label><label>Сортировка<select name="sort"><option value="default">По умолчанию</option><option value="asc">Сначала старые</option><option value="desc">Сначала новые</option></select></label><button type="submit">Найти</button></form><p id="status" role="status"></p><p id="restored" class="restored" hidden>Подсвеченные результаты восстановлены из cookies.</p><section class="news" id="results" aria-label="Новости"></section><nav class="pagination" id="pages" aria-label="Страницы новостей"></nav><dialog id="article" aria-labelledby="article-title"><h2 id="article-title">Новость</h2><p id="article-body" role="status"></p><form method="dialog"><button>Закрыть</button></form></dialog></main>
+  <footer class="wrap footer">Бондаренко Ксения Константиновна · Веб-программирование</footer>
+</body>
+</html>
